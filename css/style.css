@@ -10,3 +10,64 @@
         background-color: red;
     }
 }
+.tudo{
+    width: 60%;
+}
+.direita{
+    text-align: right;
+}
+header img{
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.s1 img{
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    outline: 3px solid rgb(126, 123, 123);
+    outline-offset: 2px;
+}
+.s1 h1{
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    padding: 30px 0px;
+}
+.slider{
+    width: 100%;
+    overflow: hidden;
+    height: 250px;
+    
+}
+.sliderprincipal{
+    display: flex;
+    width: 200%;
+
+}
+.slidee{
+    width: 50%;
+    transition: margin-left 2s;
+}
+.slider input{
+    display: none;
+}
+.quadradinhos{
+    text-align: center;
+    margin-top: -30px;
+
+}
+.quadradinhos label{
+    margin-left: 5%;
+    margin-right: 5%;
+    color: white;
+
+}
+#bola1:checked~ .primeiro{
+    margin-left: 0%;
+}
+#bola2:checked~ .primeiro{
+    margin-left: -50%;
+}
+.quadradinhos img{
+    width: 20%;
+}
